@@ -1,0 +1,1 @@
+Everything before 23/02/18 not detailed. Everything after is logged below.
