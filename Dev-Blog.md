@@ -17,7 +17,9 @@ Also, it prints out status feedback along the way!
 
 ## **09/03/18**
 _ImagesToArray_ now has rudimentary xy lens correction. This still needs work as is unexpectedly off the mark.
+
 _ImagesToArray_ has had duplicate deletion time reduced by **80%**.
+
 Now have 2 versions of _ArrayToSTL TEST_. 1st plots a MatLib 3d plot. 2nd outputs a (poor) STL. This low quality is due to three reasons:
 * 1. _scipy.spatial.convexHull_ tessellates the outermost points necessary **such that all points are within this range**. So it can't do concaves (which is problematic anyway). There's also some currently inexplicable point being created off to one side of the model that doesn't have any clear cause. This is really messing up the data.
 I need to look more at the poisson reconstruction which is meant to be a more standard STL constructor.
